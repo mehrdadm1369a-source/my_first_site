@@ -1,0 +1,83 @@
+<div class="container">
+  <!-- بخش پروفایل -->
+  <header class="profile-header">
+    <div class="profile-image">
+      <!-- اینجا فعلاً یه جای خالی برای عکست گذاشتم -->
+      <img src="https://via.placeholder.com/150" alt="مهندس مهرداد محمدی">
+    </div>
+    <h1 class="main-title">مهندس مهرداد محمدی</h1>
+    <p class="sub-title">متخصص در توسعه وب، برنامه‌نویسی و آموزش حسابداری</p>
+  </header>
+
+  <!-- بخش کارت‌ها -->
+  <div class="cards-container">
+    <div class="card">مشاوره برنامه‌نویسی پایتون</div>
+    <div class="card">مشاوره برنامه‌نویسی HTML</div>
+    <div class="card">مشاوره برنامه‌نویسی CSS</div>
+    <div class="card">مشاوره برنامه‌نویسی جاوااسکریپت</div>
+  </div>
+</div>
+/* استایل کلی صفحه */
+body {
+  background-color: #f4f4f4;
+  font-family: 'Tahoma', sans-serif; /* برای نمایش بهتر فونت فارسی */
+  direction: rtl; /* راست‌چین کردن صفحه */
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  text-align: center;
+}
+
+/* استایل هدر و عکس */
+.profile-header {
+  margin-bottom: 40px;
+}
+
+.profile-image img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; /* گرد کردن عکس */
+  border: 5px solid #C39BD3; /* حاشیه یاسی دور عکس */
+  object-fit: cover;
+}
+
+.main-title {
+  font-size: 24px;
+  color: #333;
+  margin-top: 15px;
+}
+
+.sub-title {
+  font-size: 18px;
+  color: #C39BD3; /* رنگ یاسی که خواستی */
+  font-weight: bold;
+}
+
+/* استایل کارت‌ها */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* سایه ملایم برای کارت */
+  border-bottom: 4px solid #C39BD3; /* خط یاسی پایین هر کارت */
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  font-weight: bold;
+  color: #555;
+}
+
+/* افکت وقتی موس روی کارت میره */
+.card:hover {
+  transform: translateY(-10px);
+  background-color: #c688e0;
+}
